@@ -1,0 +1,514 @@
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: purple;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    background-color: purple;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+header p {
+    margin: 0;
+    font-size: 16px;
+    color: white;
+    border: 1px solid white;
+    padding: 5px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: white;
+}
+
+main {
+    padding: 50px;
+    background-image: url(https://homeinteriors.com.ua/wp-content/uploads/2023/09/interyer-salonu-krasy-loft.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+main h1 {
+    color: white;
+    font-size: 36px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+main p {
+    color: white;
+    font-size: 18px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    margin-bottom: 10px;
+}
+
+main a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.facebook {
+    margin-top: 100px;
+}
+
+.facebook button {
+    margin-right: 10px;
+    padding: 10px 20px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.facebook button:hover {
+    background-color: white;
+    color: purple;
+}
+
+footer {
+    background-color: white;
+    color: purple;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+footer p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.foto {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    color: black;
+}
+
+.foto img {
+    width: 1000px;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.foto-text {
+    max-width: 400px;
+    text-align: left;
+}
+
+.foto-text h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.foto-text p {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.foto-button {
+    padding: 15px 20px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.punkts {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    border-top: 1px solid black;
+}
+
+.punkts h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.punkts p {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.punkt button {
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.punkt button:hover {
+    background-color: white;
+    color: purple;
+}
+
+.Poslugi_content {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    color: black;
+    flex-direction: row;
+}
+
+.Poslugi img {
+    width: 1000px;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.Poslugi_text {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    text-align: left;
+    justify-content: center;
+    align-items: center;
+}
+
+.Poslugi_text h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.Poslugi_text p {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.Poslugi_text button {
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.Poslugi_text button:hover {
+    background-color: white;
+    color: purple;
+}
+
+.masters {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    color: black;
+    flex-direction: row;
+}
+
+.master {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.master img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.master h2 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.master p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.master button {
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.master button:hover {
+    background-color: white;
+    color: purple;
+}
+
+.types {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    color: black;
+    flex-direction: row;
+}
+
+.types button {
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.types button:hover {
+    background-color: white;
+    color: purple;
+}
+
+.akzii {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    color: black;
+    flex-direction: row;
+}
+
+.akzia {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    color: black;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.akzia img {
+    width: 580px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.akzia h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.akzia p {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.akzia button {
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.spez_akzii button {
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 100px;
+    margin-bottom: 20px;
+}
+
+.spez_akzii button:hover {
+    background-color: white;
+    color: purple;
+}
+
+.spez_akzii {
+    border-bottom: 1px solid black;
+    margin-top: 30px;
+    border-top: 1px solid black;
+}
+
+.our_team {
+    border-top: 1px solid black;
+    margin-top: 30px;
+}
+
+.Perevagi {
+    border-top: 1px solid black;
+    margin-top: 30px;
+}
+
+.Poslugi {
+    border-top: 1px solid black;
+    margin-top: 30px;
+}
+
+.Vidguk {
+    border: 1px solid black;
+    padding: 20px;
+    margin-top: 30px;
+    color: black;
+}
+
+.Vidguk h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.Vidguk p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.Vidguki {
+    margin-top: 30px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.Vadguki {
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-around;
+}
+
+.Zapyska {
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    border: 5px solid black;
+}
+
+.Zapyska img {
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10%;
+}
+
+.Zapys {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: black;
+}
+
+.Zapys h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.Zapys p {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.Zapys button {
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.Zapys button:hover {
+    background-color: white;
+    color: purple;
+}
+
+.Contacts {
+    border-top: 1px solid black;
+    margin-top: 30px;
+    padding: 20px;
+    color: black;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.Contacts h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.Contacts_info {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+
+.footer p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+}
